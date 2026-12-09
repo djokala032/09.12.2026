@@ -69,3 +69,11 @@ else:
 st.header("📊 Статистика")
 
 st.write("Брой игри в колекцията:", len(games))
+images = [
+    https://www.playstation.com/en-bg/games/minecraft/?srsltid=AY6E961zI-j9DFLHcA0ceOTfyiVGZzP_yOs5QQ4kXaG3B8MmvyaR9GDy
+    https://www.imdb.com/title/tt8020008/
+    https://store.steampowered.com/app/1506830/FIFA_22/?l=bulgarian
+    https://www.playstation.com/en-bg/games/minecraft-dungeons/?srsltid=AY6E962MJieaVNS4lHDM9xRih_GJ_4rzDMKBLkS_tIELkTp9F30WY5Rw
+    https://www.amazon.com/dp/B00EFRN2IQ?lv=shuf&channelId=500&plpRedirect=mhFallback
+
+]
